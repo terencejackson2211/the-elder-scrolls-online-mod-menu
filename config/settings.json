@@ -1,0 +1,13 @@
+{
+  "package": "The Elder Scrolls Online",
+  "version": "v1.3.4",
+  "buildId": "cb5af5c2",
+  "architecture": "x86_64",
+  "os": "Windows 10 / Windows 11",
+  "environment": {
+    "portableMode": true,
+    "hardwareAcceleration": "auto",
+    "checkUpdatesOnLaunch": false,
+    "logLevel": "info"
+  }
+}
